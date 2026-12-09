@@ -6,6 +6,7 @@ apology up as a technical progress report.
 
 import os
 
+# Buffer spent on phrasing, not on the work itself.
 PARTS = [
     "I finished it Tuesday, then spent three days making",
     "the apology sound like a technical update.",
